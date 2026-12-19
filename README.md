@@ -103,13 +103,8 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
 
 ### Support
 
-<!--
-  TODO: Replace the href below once your support page is ready:
-  - Ko-fi (recommended for Taiwan / PayPal): https://ko-fi.com/YOUR_HANDLE
-  - Buy Me a Coffee:                         https://buymeacoffee.com/YOUR_HANDLE
--->
 <div align="center">
-  <a href="https://ko-fi.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">
+  <a href="https://ko-fi.com/sces5504" target="_blank" rel="noopener noreferrer">
     <img alt="Buy me a coffee" src="./assets/support-dark.svg" width="100%" />
   </a>
 </div>
@@ -117,7 +112,6 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
 <!--
   Alternative compact badge (uncomment if you prefer a minimal badge instead of the full card):
   <p align="center">
-    <a href="https://ko-fi.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Support%20on%20Ko--fi-18181B?style=for-the-badge&logo=ko-fi&logoColor=FBBF24" alt="Ko-fi" /></a>
-    <a href="https://buymeacoffee.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-18181B?style=for-the-badge&logo=buymeacoffee&logoColor=FBBF24" alt="Buy Me a Coffee" /></a>
+    <a href="https://ko-fi.com/sces5504"><img src="https://img.shields.io/badge/Support%20on%20Ko--fi-18181B?style=for-the-badge&logo=ko-fi&logoColor=FBBF24" alt="Ko-fi" /></a>
   </p>
 -->
