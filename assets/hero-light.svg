@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 228" width="860" height="228" role="img" aria-label="Mori-Fang — Medical Intern and Off-Duty Builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 228" width="860" height="228" role="img" aria-label="Mori-Fang — Casual Builder">
   <defs>
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
@@ -64,12 +64,12 @@
   <!-- Top metadata bar -->
   <circle cx="42" cy="36" r="3.5" fill="#10b981" class="pulse-ring"/>
   <circle cx="42" cy="36" r="3.5" fill="#10b981"/>
-  <text x="56" y="40" fill="#57606a" font-size="11" letter-spacing="1.4" class="font-mono">TAIWAN · NYCU MEDICINE · OFF-DUTY BUILDER</text>
+  <text x="56" y="40" fill="#57606a" font-size="11" letter-spacing="1.4" class="font-mono">TAIWAN · GAMES &amp; WEB EXPERIMENTS</text>
   <text x="822" y="40" text-anchor="end" fill="#8c959f" font-size="11" letter-spacing="1.2" class="font-mono">@SCES5504</text>
 
   <!-- Editorial title & subtitle -->
   <text x="38" y="102" fill="#1f2328" font-size="38" font-weight="700" letter-spacing="-1.1" class="font-sans">Mori-Fang<tspan fill="#0284c7" class="cursor">_</tspan></text>
-  <text x="40" y="132" fill="#57606a" font-size="15.5" font-weight="400" class="font-sans">Medical intern by day. Building browser games &amp; quirky web tools after hours.</text>
+  <text x="40" y="132" fill="#57606a" font-size="15.5" font-weight="400" class="font-sans">Casual builder crafting browser games, interactive web tools &amp; Mac gaming projects.</text>
 
   <!-- Subtle ECG baseline -->
   <path
@@ -91,6 +91,6 @@
     class="ecg-trace"/>
 
   <!-- Footer vitals labels -->
-  <text x="38" y="208" fill="#8c959f" font-size="10.5" letter-spacing="1.1" class="font-mono">MEDICINE × INTERACTIVE GAMES × WEB EXPERIMENTS</text>
-  <text x="822" y="208" text-anchor="end" fill="#0284c7" font-size="10.5" letter-spacing="1.1" class="font-mono">NSR · 72 BPM</text>
+  <text x="38" y="208" fill="#8c959f" font-size="10.5" letter-spacing="1.1" class="font-mono">BROWSER GAMES · WEB TOOLS · MAC GAMING</text>
+  <text x="822" y="208" text-anchor="end" fill="#0284c7" font-size="10.5" letter-spacing="1.1" class="font-mono">72 BPM</text>
 </svg>

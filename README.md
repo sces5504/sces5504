@@ -1,6 +1,6 @@
 <!-- Hero Banner (Fixed Dark Masthead) -->
 <div align="center">
-  <img alt="Mori-Fang — Medical Intern & Off-Duty Builder" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="Mori-Fang — Casual Builder" src="./assets/hero-dark.svg" width="100%" />
 </div>
 
 <!-- Subtle Typing Subtitle (Auto-adapts to GitHub Light / Dark Mode) -->
@@ -8,15 +8,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+interactive+web+experiments.;Tinkering+with+Mac+gaming+on+Apple+Silicon.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=57606A&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=57606A&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+interactive+web+experiments.;Tinkering+with+Mac+gaming+on+Apple+Silicon.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
     />
     <img
       alt="Typing status"
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+interactive+web+experiments.;Tinkering+with+Mac+gaming+on+Apple+Silicon.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
     />
   </picture>
 </div>
@@ -25,9 +25,9 @@
 
 ### About
 
-Medical intern at **National Yang Ming Chiao Tung University** in Taiwan. In my off-duty hours, I enjoy casual coding — crafting **browser-native games**, **interactive medical learning tools**, and **playful web archives** that anyone can open and try right away.
+Based in Taiwan — coding casually in my spare time, building **browser-native games**, **interactive web apps**, and small playful tools that anyone can open and try right away.
 
-I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Metal, Game Porting Toolkit, and open-source projects that bring more games to macOS.
+I'm also into **Mac gaming** on Apple Silicon — tinkering with Metal, Game Porting Toolkit, and open-source projects that bring more games to macOS.
 
 <br />
 
