@@ -1,14 +1,24 @@
-<!-- Hero Banner (Fixed GitHub Dark Aesthetic) -->
+<!-- Hero Banner (Fixed Dark Masthead) -->
 <div align="center">
   <img alt="Mori-Fang — Medical Intern & Off-Duty Builder" src="./assets/hero-dark.svg" width="100%" />
 </div>
 
-<!-- Subtle Typing Subtitle -->
+<!-- Subtle Typing Subtitle (Auto-adapts to GitHub Light / Dark Mode) -->
 <div align="center">
-  <img
-    alt="Typing status"
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=57606A&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
+    />
+    <img
+      alt="Typing status"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
+    />
+  </picture>
 </div>
 
 <br />
@@ -89,14 +99,22 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
 
 <!-- Auto-updated daily via .github/workflows/stats.yml -->
 <div align="center">
-  <img alt="GitHub Snapshot & Language Distribution" src="./assets/stats-dark.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Snapshot & Language Distribution" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
 </div>
 
 <br />
 
 <!-- Auto-updated every 12h via .github/workflows/snake.yml -->
 <div align="center">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake-dark.svg" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 <br />
@@ -105,7 +123,11 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
 
 <div align="center">
   <a href="https://ko-fi.com/sces5504" target="_blank" rel="noopener noreferrer">
-    <img alt="Buy me a coffee" src="./assets/support-dark.svg" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/support-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/support-light.svg" />
+      <img alt="Buy me a coffee" src="./assets/support-dark.svg" width="100%" />
+    </picture>
   </a>
 </div>
 
