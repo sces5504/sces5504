@@ -1,6 +1,6 @@
 <!-- Hero Banner (Fixed Dark Masthead) -->
 <div align="center">
-  <img alt="Mori-Fang — Casual Builder" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="Mori-Fang — Casual Builder" src="https://raw.githubusercontent.com/sces5504/sces5504/main/assets/hero-dark.svg?v=2" width="100%" />
 </div>
 
 <!-- Subtle Typing Subtitle (Auto-adapts to GitHub Light / Dark Mode) -->
@@ -124,9 +124,9 @@ I'm also into **Mac gaming** on Apple Silicon — tinkering with Metal, Game Por
 <div align="center">
   <a href="https://ko-fi.com/sces5504" target="_blank" rel="noopener noreferrer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/support-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/support-light.svg" />
-      <img alt="Buy me a coffee" src="./assets/support-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sces5504/sces5504/main/assets/support-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sces5504/sces5504/main/assets/support-light.svg?v=2" />
+      <img alt="Buy me a coffee" src="https://raw.githubusercontent.com/sces5504/sces5504/main/assets/support-dark.svg?v=2" width="100%" />
     </picture>
   </a>
 </div>
