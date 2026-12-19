@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 228" width="860" height="228" role="img" aria-label="Mori-Fang — Medical Intern and Off-Duty Builder">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="72%" cy="76%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ecg-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="68%" stop-color="#7dd3fc" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8b949e" opacity="0.12"/>
+    </pattern>
+    <filter id="ecg-glow-dark" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, monospace;
+    }
+    .pulse-ring {
+      transform-origin: 42px 36px;
+      animation: ping 2.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .ecg-trace {
+      stroke-dasharray: 240 900;
+      stroke-dashoffset: 240;
+      animation: ecg-sweep 3.8s linear infinite;
+    }
+    .cursor {
+      animation: blink 1.2s step-end infinite;
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.7; }
+      70%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+    @keyframes ecg-sweep {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: -900; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring, .ecg-trace, .cursor { animation: none; }
+      .ecg-trace { stroke-dasharray: none; stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="0.5" y="0.5" width="859" height="227" rx="14" fill="url(#bg-dark)" stroke="#21262d" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="226" rx="13.5" fill="url(#dots-dark)"/>
+  <rect x="1" y="1" width="858" height="226" rx="13.5" fill="url(#glow-dark)"/>
+
+  <!-- Top metadata bar -->
+  <circle cx="42" cy="36" r="3.5" fill="#34d399" class="pulse-ring"/>
+  <circle cx="42" cy="36" r="3.5" fill="#34d399"/>
+  <text x="56" y="40" fill="#8b949e" font-size="11" letter-spacing="1.4" class="font-mono">TAIWAN · NYCU MEDICINE · OFF-DUTY BUILDER</text>
+  <text x="822" y="40" text-anchor="end" fill="#6e7681" font-size="11" letter-spacing="1.2" class="font-mono">@SCES5504</text>
+
+  <!-- Editorial title & subtitle -->
+  <text x="38" y="102" fill="#f0f6fc" font-size="38" font-weight="700" letter-spacing="-1.1" class="font-sans">Mori-Fang<tspan fill="#38bdf8" class="cursor">_</tspan></text>
+  <text x="40" y="132" fill="#9ca3af" font-size="15.5" font-weight="400" class="font-sans">Medical intern by day. Building browser games &amp; quirky web tools after hours.</text>
+
+  <!-- Subtle ECG baseline -->
+  <path
+    d="M 38 182 L 455 182 C 463 182 466 175 473 175 C 480 175 483 182 491 182 L 504 182 L 510 189 L 520 144 L 530 198 L 538 182 L 556 182 C 566 182 571 169 582 169 C 593 169 598 182 608 182 L 822 182"
+    fill="none"
+    stroke="#21262d"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+  <!-- Animated ECG traveling pulse -->
+  <path
+    d="M 38 182 L 455 182 C 463 182 466 175 473 175 C 480 175 483 182 491 182 L 504 182 L 510 189 L 520 144 L 530 198 L 538 182 L 556 182 C 566 182 571 169 582 169 C 593 169 598 182 608 182 L 822 182"
+    fill="none"
+    stroke="url(#ecg-grad-dark)"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#ecg-glow-dark)"
+    class="ecg-trace"/>
+
+  <!-- Footer vitals labels -->
+  <text x="38" y="208" fill="#6e7681" font-size="10.5" letter-spacing="1.1" class="font-mono">MEDICINE × INTERACTIVE GAMES × WEB EXPERIMENTS</text>
+  <text x="822" y="208" text-anchor="end" fill="#38bdf8" opacity="0.85" font-size="10.5" letter-spacing="1.1" class="font-mono">NSR · 72 BPM</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 112" width="860" height="112" role="img" aria-label="Support Mori-Fang with a coffee">
+  <defs>
+    <linearGradient id="sup-bg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#141923"/>
+    </linearGradient>
+    <radialGradient id="sup-glow-dark" cx="90%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, monospace;
+    }
+    .steam-1 { animation: steam 2.6s ease-in-out infinite; }
+    .steam-2 { animation: steam 2.6s ease-in-out 0.6s infinite; }
+    .steam-3 { animation: steam 2.6s ease-in-out 1.2s infinite; }
+    @keyframes steam {
+      0% { transform: translateY(3px); opacity: 0; }
+      45% { opacity: 0.85; }
+      100% { transform: translateY(-5px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .steam-1, .steam-2, .steam-3 { animation: none; opacity: 0.7; }
+    }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="0.5" y="0.5" width="859" height="111" rx="14" fill="url(#sup-bg-dark)" stroke="#21262d" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="110" rx="13.5" fill="url(#sup-glow-dark)"/>
+
+  <!-- Minimalist Coffee Icon Container -->
+  <rect x="28" y="28" width="56" height="56" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <g transform="translate(40, 38)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Animated steam -->
+    <path d="M 9 7 C 9 4.5 11 4.5 11 2" stroke="#fbbf24" stroke-width="1.5" class="steam-1"/>
+    <path d="M 15 6 C 15 3.5 17 3.5 17 1" stroke="#fbbf24" stroke-width="1.5" class="steam-2"/>
+    <path d="M 21 7 C 21 4.5 23 4.5 23 2" stroke="#fbbf24" stroke-width="1.5" class="steam-3"/>
+    <!-- Cup body -->
+    <path d="M 6 12 H 24 V 23 C 24 27.4 20.4 31 16 31 H 14 C 9.6 31 6 27.4 6 23 V 12 Z" stroke="#f0f6fc" stroke-width="1.7"/>
+    <!-- Cup handle -->
+    <path d="M 24 14 H 26.5 C 28.7 14 30.5 15.8 30.5 18 C 30.5 20.2 28.7 22 26.5 22 H 24" stroke="#f0f6fc" stroke-width="1.7"/>
+    <!-- Saucer -->
+    <path d="M 4 34 H 26" stroke="#8b949e" stroke-width="1.5"/>
+  </g>
+
+  <!-- Copy -->
+  <text x="104" y="49" fill="#f0f6fc" font-size="17" font-weight="600" letter-spacing="-0.2" class="font-sans">Fuel the after-hours builds</text>
+  <text x="104" y="72" fill="#8b949e" font-size="13.5" class="font-sans">If a browser game or med-study tool made your day, buy me a coffee.</text>
+
+  <!-- Minimalist CTA Pill -->
+  <rect x="654" y="36" width="174" height="40" rx="20" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="741" y="61" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="600" letter-spacing="0.2" class="font-sans">Buy me a coffee  →</text>
+</svg>
