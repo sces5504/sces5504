@@ -1,28 +1,14 @@
-<!-- Hero Banner (Auto-adapts to GitHub Light / Dark Mode) -->
+<!-- Hero Banner (Fixed GitHub Dark Aesthetic) -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Mori-Fang — Medical Intern & Off-Duty Builder" src="./assets/hero-dark.svg" width="100%" />
-  </picture>
+  <img alt="Mori-Fang — Medical Intern & Off-Duty Builder" src="./assets/hero-dark.svg" width="100%" />
 </div>
 
 <!-- Subtle Typing Subtitle -->
 <div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=57606A&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
-    />
-    <img
-      alt="Typing status"
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
-    />
-  </picture>
+  <img
+    alt="Typing status"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=34&lines=Building+browser+games+%26+web+experiments+between+shifts.;Turning+immunology+%26+microbiology+into+playable+games.;Casual+coding%2C+thoughtful+craft+%E2%80%94+one+commit+at+a+time."
+  />
 </div>
 
 <br />
@@ -40,6 +26,16 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/sahib453/WinMac"><strong>WinMac</strong></a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/sahib453/WinMac/commits?author=sces5504">Contributor ↗</a>
+      <br />
+      <sub>Run Xbox Series titles on Apple Silicon Macs using a native Metal backend, CrossOver Wine, and Rosetta 2.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/github/stars/sahib453/WinMac?style=flat-square&label=%E2%98%85&color=18181B&labelColor=18181B" alt="WinMac GitHub stars" align="absmiddle" />
+      &nbsp;<code>Rust</code> <code>Mac Gaming</code> <code>Metal</code>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/sces5504/tomica-codex"><strong>Tomica Codex</strong></a>
       &nbsp;·&nbsp;
       <a href="https://sces5504.github.io/tomica-codex/">Live ↗</a>
@@ -48,26 +44,8 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
       <br /><br />
       <code>JavaScript</code> <code>Web App</code>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sces5504/Immuminati"><strong>Immuminati</strong></a>
-      &nbsp;·&nbsp;
-      <a href="https://sces5504.github.io/Immuminati/">Play ↗</a>
-      <br />
-      <sub>An immunology strategy learning game designed to make complex immune pathways intuitive for university students.</sub>
-      <br /><br />
-      <code>TypeScript</code> <code>Med-Ed</code>
-    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sces5504/immune-frontline"><strong>Immune Frontline</strong></a>
-      &nbsp;·&nbsp;
-      <a href="https://sces5504.github.io/immune-frontline/">Play ↗</a>
-      <br />
-      <sub>A turn-based microbiology and immunology learning game exploring host defense against pathogens.</sub>
-      <br /><br />
-      <code>HTML5</code> <code>Med-Ed</code>
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sces5504/Dreambound"><strong>Dreambound</strong></a>
       &nbsp;·&nbsp;
@@ -77,25 +55,14 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
       <br /><br />
       <code>JavaScript</code> <code>Roguelite</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sces5504/Solaria-Remaster"><strong>Solaria · Remaster</strong></a>
+      <a href="https://github.com/sces5504/Immuminati"><strong>Immuminati</strong></a>
       &nbsp;·&nbsp;
-      <a href="https://sces5504.github.io/Solaria-Remaster/">Play ↗</a>
+      <a href="https://sces5504.github.io/Immuminati/">Play ↗</a>
       <br />
-      <sub>Original pixel-art top-down action roguelite featuring distinct classes, elemental reactions, and build crafting.</sub>
+      <sub>An immunology strategy learning game designed to make complex immune pathways intuitive for university students.</sub>
       <br /><br />
-      <code>HTML5</code> <code>Pixel Art</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sces5504/plexulisa"><strong>Plexulisa</strong></a>
-      &nbsp;·&nbsp;
-      <a href="https://sces5504.github.io/plexulisa/">Play ↗</a>
-      <br />
-      <sub>A tactile snow-globe marble maze built as a bite-sized interactive physics experiment.</sub>
-      <br /><br />
-      <code>JavaScript</code> <code>Interactive</code>
+      <code>TypeScript</code> <code>Med-Ed</code>
     </td>
   </tr>
 </table>
@@ -122,22 +89,14 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
 
 <!-- Auto-updated daily via .github/workflows/stats.yml -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img alt="GitHub Snapshot & Language Distribution" src="./assets/stats-dark.svg" width="100%" />
-  </picture>
+  <img alt="GitHub Snapshot & Language Distribution" src="./assets/stats-dark.svg" width="100%" />
 </div>
 
 <br />
 
 <!-- Auto-updated every 12h via .github/workflows/snake.yml -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake-dark.svg" width="100%" />
-  </picture>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sces5504/sces5504/output/github-snake-dark.svg" width="100%" />
 </div>
 
 <br />
@@ -151,11 +110,7 @@ I'm also an enthusiast of **Mac gaming** on Apple Silicon — tinkering with Met
 -->
 <div align="center">
   <a href="https://ko-fi.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/support-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/support-light.svg" />
-      <img alt="Buy me a coffee" src="./assets/support-dark.svg" width="100%" />
-    </picture>
+    <img alt="Buy me a coffee" src="./assets/support-dark.svg" width="100%" />
   </a>
 </div>
 
