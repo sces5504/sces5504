@@ -25,10 +25,10 @@
   <text x="34" y="38" fill="#57606a" font-size="11" letter-spacing="1.3" class="font-mono">GITHUB SNAPSHOT</text>
   <rect x="34" y="58" width="146" height="50" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
   <text x="48" y="78" fill="#8c959f" font-size="9.5" letter-spacing="0.9" class="font-mono">ORIGINAL REPOS</text>
-  <text x="48" y="99" fill="#1f2328" font-size="18" font-weight="600" class="font-sans">11</text>
+  <text x="48" y="99" fill="#1f2328" font-size="18" font-weight="600" class="font-sans">9</text>
   <rect x="194" y="58" width="146" height="50" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
   <text x="208" y="78" fill="#8c959f" font-size="9.5" letter-spacing="0.9" class="font-mono">LIVE WEB APPS</text>
-  <text x="208" y="99" fill="#1f2328" font-size="18" font-weight="600" class="font-sans">11</text>
+  <text x="208" y="99" fill="#1f2328" font-size="18" font-weight="600" class="font-sans">9</text>
   <rect x="34" y="120" width="146" height="50" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
   <text x="48" y="140" fill="#8c959f" font-size="9.5" letter-spacing="0.9" class="font-mono">LANGUAGES</text>
   <text x="48" y="161" fill="#1f2328" font-size="18" font-weight="600" class="font-sans">7</text>
@@ -41,35 +41,35 @@
 
   <!-- Right panel: Top Languages -->
   <text x="394" y="38" fill="#57606a" font-size="11" letter-spacing="1.3" class="font-mono">LANGUAGE DISTRIBUTION</text>
-  <text x="826" y="38" text-anchor="end" fill="#8c959f" font-size="10" letter-spacing="0.8" class="font-mono">UPDATED 2026-12-19</text>
+  <text x="826" y="38" text-anchor="end" fill="#8c959f" font-size="10" letter-spacing="0.8" class="font-mono">UPDATED 2026-12-20</text>
 
   <!-- Stacked progress bar -->
   <rect x="394.0" y="66" width="432.0" height="8" rx="4" fill="#e2e8f0"/>
   <g clip-path="url(#bar-clip-light)">
-    <rect x="394.0" y="66" width="205.5" height="8" rx="3" fill="#fb7185"/>
-    <rect x="601.5" y="66" width="162.0" height="8" rx="3" fill="#fbbf24"/>
-    <rect x="765.6" y="66" width="37.1" height="8" rx="3" fill="#38bdf8"/>
-    <rect x="804.7" y="66" width="8.9" height="8" rx="3" fill="#34d399"/>
-    <rect x="815.6" y="66" width="7.6" height="8" rx="3" fill="#a78bfa"/>
+    <rect x="394.0" y="66" width="206.8" height="8" rx="3" fill="#fb7185"/>
+    <rect x="602.8" y="66" width="162.5" height="8" rx="3" fill="#fbbf24"/>
+    <rect x="767.2" y="66" width="37.1" height="8" rx="3" fill="#38bdf8"/>
+    <rect x="806.4" y="66" width="7.6" height="8" rx="3" fill="#a78bfa"/>
+    <rect x="816.0" y="66" width="7.2" height="8" rx="3" fill="#34d399"/>
     <rect x="825.2" y="66" width="4.0" height="8" rx="3" fill="#64748b"/>
   </g>
 
   <!-- Legend -->
   <circle cx="398" cy="100" r="4" fill="#fb7185"/>
   <text x="410" y="104" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">HTML</text>
-  <text x="600" y="104" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">48.7%</text>
+  <text x="600" y="104" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">49.0%</text>
   <circle cx="624" cy="100" r="4" fill="#fbbf24"/>
   <text x="636" y="104" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">JavaScript</text>
-  <text x="826" y="104" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">38.4%</text>
+  <text x="826" y="104" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">38.5%</text>
   <circle cx="398" cy="126" r="4" fill="#38bdf8"/>
   <text x="410" y="130" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">TypeScript</text>
   <text x="600" y="130" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">8.8%</text>
-  <circle cx="624" cy="126" r="4" fill="#34d399"/>
-  <text x="636" y="130" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">Python</text>
-  <text x="826" y="130" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">2.1%</text>
-  <circle cx="398" cy="152" r="4" fill="#a78bfa"/>
-  <text x="410" y="156" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">CSS</text>
-  <text x="600" y="156" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">1.8%</text>
+  <circle cx="624" cy="126" r="4" fill="#a78bfa"/>
+  <text x="636" y="130" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">CSS</text>
+  <text x="826" y="130" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">1.8%</text>
+  <circle cx="398" cy="152" r="4" fill="#34d399"/>
+  <text x="410" y="156" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">Python</text>
+  <text x="600" y="156" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">1.7%</text>
   <circle cx="624" cy="152" r="4" fill="#64748b"/>
   <text x="636" y="156" fill="#1f2328" font-size="12.5" font-weight="500" class="font-sans">Other</text>
   <text x="826" y="156" text-anchor="end" fill="#57606a" font-size="12" class="font-mono">0.2%</text>
